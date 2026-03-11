@@ -1,0 +1,17 @@
+{
+    "user": {
+        "first_name": "Hunter",
+        "last_name": "Galloway",
+        "email": "hunter.galloway@bunt.com",
+        "age": 24
+    },
+    "order": {
+        "id": "ORD-9981",
+        "total": 149.99,
+        "items": ["widget", "gadget", "doohickey"]
+    },
+    "metadata": {
+        "source": "web",
+        "timestamp": "2026-03-11T10:00:00Z"
+    }
+}
